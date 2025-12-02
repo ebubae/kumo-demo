@@ -36,7 +36,7 @@ kumoai==2.4.1
 libsql-experimental==0.0.55
 markupsafe==3.0.2
 maxim-py==3.10.9
-mcp==1.15.0
+mcp==1.23.0
 multidict==6.6.4
 mysql-connector-python==9.4.0
 narwhals==2.5.0
