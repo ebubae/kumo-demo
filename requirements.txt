@@ -56,7 +56,7 @@ pydantic-settings==2.11.0
 pyhumps==3.8.0
 python-dateutil==2.9.0.post0
 python-dotenv==1.1.1
-python-multipart==0.0.20
+python-multipart==0.0.22
 pytz==2025.2
 pywin32==311 ; sys_platform == 'win32'
 quart==0.20.0
